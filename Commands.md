@@ -11,6 +11,9 @@ All the commands
 - [p]punch **
 - [p]ping **
 
+***
+
+
 ** These cogs are V2  
 *** These cogs are V3  
 **** These cogs are V2&V3
