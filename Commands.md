@@ -1,6 +1,6 @@
 All the commands
 
-- [p]ship ****_v2_
+- [p]ship ****
 - [p]hug **
 - [p]slap **
 - [p]kiss **
